@@ -2,13 +2,14 @@
 
 
 ## Fecha	
-Concepto	Descripción
+**Concepto**
+Descripción
 
 ###Diciembre 2014:	
 **Modelo de clases  e implementación de Hibernate.** 
 Creación del modelo de clases distribuido en 4 paquetes, el .controller, .model, .view y .test.
 
-**Vista y Testing**
+**Vista y Testing.**
 Se crea una vista simple, el MainView, un controlador que llama a un método de test que introducirá datos de test en todas las tablas para comprobar su correcto funcionamiento y la correcta implementación de Hibernate. El modelo está basado en una interface ExerciseDAO la cual implementarán tanto la capa DAO de Fitness como Cardio, estas a su vez extenderán la clase Observable la cual aprovecharemos para actualizar la vista. El resultado es correcto, sin problemas logramos un funcionamiento estable
 
 ###Enero 2015:

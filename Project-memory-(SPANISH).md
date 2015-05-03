@@ -53,3 +53,10 @@ Creamos en el package control una clase de utilidades ConversorUtilities que por
 
 **Observable.**
 Retiramos la herencia de la clase Observable a GenericDAO para extender la misma en el Controlador. Debe ser más útil en este caso. Aún por sacar provecho
+
+###Abril 2015:
+**Corrección de diversos errores.**
+Corregimos errores de diseño en los paneles de creación de ejercicios, ya que era imposible cambiar el nombre a un ejercicio debido a que intercambiabamos el TextField por un ComboBox. Ahora cambia dinámicamente dependiendo del tipo de operación a realizar. Un panel, (CardioExercisePanel) lo hace ocultando los controles o haciéndolos visibles dependiendo de la operación, el otro (FitnessExercisePanel) los elimina o recoloca en el panel dependiendo de la operación. Dos maneras diferentes de realizar lo mismo. La primera resulta más sencilla
+
+**Implementación de controles de ventana.**
+Implementamos que se pueda mover la ventana principal mediante los cursores de teclado, no obstante solo funciona en la principal y no se hereda hacia abajo, deberíamos arreglar esto.
